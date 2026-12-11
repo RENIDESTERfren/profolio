@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eleija A. Ganal | Computer Engineering Student</title>
+  <meta name="description" content="Portfolio of Eleija A. Ganal, 2nd year BS Computer Engineering student. Projects, skills and contact details.">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Apply the saved theme before paint (dark is the default)
+    try {
+      var t = localStorage.getItem('theme');
+      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  </script>
+</head>
+<body>
+
+  <canvas id="petals" aria-hidden="true"></canvas>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a class="brand" href="#home" aria-label="Back to top"><span class="sprite" data-sprite="heart" data-px="3"></span>EG</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><i></i><i></i><i></i></button>
+    <nav id="navLinks" aria-label="Main">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#education">Education</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Switch between dark and light theme" title="Switch theme">
+      <span class="sprite icon-moon" data-sprite="moon" data-px="3"></span>
+      <span class="sprite icon-sun" data-sprite="sun" data-px="3"></span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow rise" style="--d:0">ELEIJA A. GANAL</p>
+          <h1 class="rise" style="--d:1">
+            <span class="sprite" data-sprite="sakura" data-px="4"></span>
+            Hi, I'm Eleija
+            <span class="sprite" data-sprite="sakura" data-px="4"></span>
+          </h1>
+          <p class="typed rise" style="--d:2">I'm a <span id="typed"></span><span class="cursor" aria-hidden="true"></span></p>
+          <!-- EDIT: change this intro to your own words -->
+          <p class="intro rise" style="--d:3">Second-year Computer Engineering student who likes seeing how things work, from the lines of code to the circuits underneath. Currently building, breaking and learning.</p>
+          <div class="cta rise" style="--d:4">
+            <a class="btn primary" href="#projects">View my work</a>
+            <a class="icon-btn" href="mailto:ganaleleijagr8@gmail.com" aria-label="Email me" title="Email"><span class="sprite" data-sprite="mail" data-px="3"></span></a>
+                        <a class="icon-btn" href="https://www.linkedin.com/in/eleija-ganal-216723353/" id="linkedinIcon" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><span class="sprite" data-sprite="user" data-px="3"></span></a>
+          </div>
+        </div>
+
+        <div class="hero-photo rise" style="--d:2">
+          <div class="halo" aria-hidden="true"></div>
+          <img src="images/eleija.webp" alt="Eleija A. Ganal standing with arms crossed, smiling" width="488" height="838" fetchpriority="high">
+          <span class="sprite float f1" data-sprite="star" data-px="4" aria-hidden="true"></span>
+          <span class="sprite float f2" data-sprite="sparkle" data-px="4" aria-hidden="true"></span>
+          <span class="sprite float f3" data-sprite="heart" data-px="4" aria-hidden="true"></span>
+        </div>
+      </div>
+
+      <!-- Skills strip -->
+      <div class="strip" aria-label="Skills">
+        <div class="strip-track">
+          <ul>
+            <li>C++</li><li>Python</li><li>Java</li><li>SQL</li><li>Microsoft Excel</li><li>Git &amp; GitHub</li><li>AutoCAD</li><li>Adobe Illustrator</li><li>VS Code</li><li>NetBeans</li>
+          </ul>
+          <ul aria-hidden="true">
+            <li>C++</li><li>Python</li><li>Java</li><li>SQL</li><li>Microsoft Excel</li><li>Git &amp; GitHub</li><li>AutoCAD</li><li>Adobe Illustrator</li><li>VS Code</li><li>NetBeans</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="about">
+        <div class="about-left reveal">
+          <p class="kicker">GET TO KNOW ME</p>
+          <h2><span class="sprite" data-sprite="sakura" data-px="3"></span>About <em>Me</em><span class="sprite" data-sprite="sakura" data-px="3"></span></h2>
+          <!-- EDIT: replace this draft with your own words -->
+          <p>I'm Eleija A. Ganal, a second-year Computer Engineering student in BSCPE 2-1. I'm drawn to the place where software and hardware meet, and I enjoy turning abstract ideas into something I can actually see and test.</p>
+          <p>Most of my time goes into learning C++, Python and Java, and building projects that help me understand how things work. I also like designing in Adobe Illustrator and drafting in AutoCAD.</p>
+          <div class="stats">
+            <div><b data-count="3">0</b><span>Languages</span></div>
+            <div><b data-count="8">0</b><span>Tools &amp; skills</span></div>
+            <div><b data-count="1">0</b><span>Project, more coming</span></div>
+            <div><b data-count="4">0</b><span>Soft skills</span></div>
+          </div>
+        </div>
+
+        <div class="about-art reveal" aria-hidden="true">
+          <div class="art-glow"></div>
+          <span class="sprite big" data-sprite="sakura" data-px="22"></span>
+        </div>
+
+        <div class="about-right">
+          <div class="glass reveal">
+            <h3>How I work</h3>
+            <p>I like leading when it's needed and collaborating when it's not. I break big problems into small steps, which is also why I built AlgoLens.</p>
+          </div>
+          <div class="glass reveal">
+            <h3>What I'm after</h3>
+            <p>Projects and chances to learn: more code, more data and more things I can build with my teammates.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="section-head reveal">
+        <h2><span class="sprite" data-sprite="sakura" data-px="3"></span>Skills<span class="sprite" data-sprite="sakura" data-px="3"></span></h2>
+        <p>What I use and how comfortable I am with it</p>
+      </div>
+
+      <div class="legend reveal" aria-hidden="true">
+        <span><i class="seg on"></i><i class="seg"></i><i class="seg"></i> Basic</span>
+        <span><i class="seg on"></i><i class="seg on"></i><i class="seg"></i> Intermediate</span>
+        <span><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i> Advanced</span>
+      </div>
+
+      <div class="skill-list">
+        <div class="skill glass reveal"><span class="name">SQL <small>queries, joins, grouping</small></span><span class="meter" data-level="1"></span><span class="lvl">Basic</span></div>
+        <div class="skill glass reveal"><span class="name">Microsoft Excel <small>formulas, pivot tables, charts</small></span><span class="meter" data-level="2"></span><span class="lvl">Intermediate</span></div>
+        <div class="skill glass reveal"><span class="name">Basic statistics</span><span class="meter" data-level="1"></span><span class="lvl">Basic</span></div>
+        <div class="skill glass reveal"><span class="name">Data visualization <small>Power BI or Tableau</small></span><span class="meter" data-level="0"></span><span class="lvl">Not yet</span></div>
+        <div class="skill glass reveal"><span class="name">Python <small>for data analysis</small></span><span class="meter" data-level="1"></span><span class="lvl">Basic</span></div>
+        <div class="skill glass reveal"><span class="name">Git &amp; GitHub</span><span class="meter" data-level="1"></span><span class="lvl">Basic</span></div>
+        <div class="skill glass reveal"><span class="name">Presentation &amp; communication</span><span class="meter" data-level="2"></span><span class="lvl">Intermediate</span></div>
+        <div class="skill glass reveal"><span class="name">Critical thinking</span><span class="meter" data-level="2"></span><span class="lvl">Intermediate</span></div>
+      </div>
+
+      <div class="soft-head reveal"><h3>Soft skills</h3></div>
+      <div class="soft-grid">
+        <div class="soft glass reveal"><span class="sprite" data-sprite="star" data-px="3"></span>Leadership &amp; team collaboration</div>
+        <div class="soft glass reveal"><span class="sprite" data-sprite="sparkle" data-px="3"></span>Critical thinking &amp; problem-solving</div>
+        <div class="soft glass reveal"><span class="sprite" data-sprite="heart" data-px="3"></span>Creativity &amp; innovation</div>
+        <div class="soft glass reveal"><span class="sprite" data-sprite="moon" data-px="3"></span>Time management &amp; organization</div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="section-head reveal">
+        <h2><span class="sprite" data-sprite="sakura" data-px="3"></span>Projects<span class="sprite" data-sprite="sakura" data-px="3"></span></h2>
+        <p>Things I've built</p>
+      </div>
+
+      <article class="project glass reveal">
+        <!-- Decorative preview. To use a real screenshot, replace the whole .preview div with:
+             <img class="shot" src="images/algolens.png" alt="AlgoLens screenshot"> -->
+        <div class="preview" aria-hidden="true">
+          <div class="titlebar"><i></i><i></i><i></i><span>algolens.exe</span></div>
+          <div class="preview-body">
+            <div class="code">
+              <div class="ln"><i>1</i>for i in range(n):</div>
+              <div class="ln"><i>2</i>  for j in range(n - i - 1):</div>
+              <div class="ln"><i>3</i>    if a[j] &gt; a[j + 1]:</div>
+              <div class="ln"><i>4</i>      swap(a[j], a[j + 1])</div>
+            </div>
+            <div class="bars">
+              <b style="--h:62%"></b><b style="--h:35%"></b><b style="--h:82%"></b><b style="--h:48%"></b>
+              <b style="--h:92%"></b><b style="--h:28%"></b><b style="--h:70%"></b><b style="--h:54%"></b>
+            </div>
+          </div>
+        </div>
+        <div class="project-body">
+          <p class="kicker">DSA FINAL PROJECT</p>
+          <h3>AlgoLens</h3>
+          <p>AlgoLens lets you watch algorithms run one step at a time. Each step is drawn on screen while the matching line of code lights up beside it, so you can see what the algorithm does and why.</p>
+          <p>The app has a soft, neomorphic design in maroon and cream, with a dark mode.</p>
+          <ul class="tags">
+            <li>Algorithm visualizer</li>
+            <li>Step-by-step code tracing</li>
+            <li>Neomorphic UI</li>
+            <li>Dark mode</li>
+          </ul>
+          <a class="btn primary" href="https://github.com/P1tch-Black/Algo_Visualizer" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+        </div>
+      </article>
+
+      <!-- To add another project, copy the <article class="project glass reveal"> block above and edit it. -->
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section id="certificates" class="section">
+      <div class="section-head reveal">
+        <h2><span class="sprite" data-sprite="sakura" data-px="3"></span>Certificates<span class="sprite" data-sprite="sakura" data-px="3"></span></h2>
+        <p>Achievements &amp; certifications</p>
+      </div>
+      <div class="cert-grid">
+        <div class="glass cert empty reveal">
+          <span class="sprite" data-sprite="trophy" data-px="5" aria-hidden="true"></span>
+          <h3>Coming soon</h3>
+          <p>Certificates will be added here.</p>
+        </div>
+        <!-- To add a certificate, copy this block and edit it:
+        <div class="glass cert reveal">
+          <div class="cert-top"><h3>Certificate name</h3><span class="year">2026</span></div>
+          <p class="issuer">Issuer</p>
+          <a href="LINK-TO-CERTIFICATE" target="_blank" rel="noopener">View certificate</a>
+        </div>
+        -->
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <div class="edu">
+        <div class="edu-art reveal" aria-hidden="true">
+          <div class="art-glow"></div>
+          <span class="sprite big" data-sprite="sakura" data-px="16"></span>
+        </div>
+        <div class="edu-body">
+          <div class="section-head left reveal">
+            <h2><span class="sprite" data-sprite="sakura" data-px="3"></span>Education<span class="sprite" data-sprite="sakura" data-px="3"></span></h2>
+            <p>My academic journey</p>
+          </div>
+          <!-- EDIT: check the school name and add the years -->
+          <div class="glass edu-card reveal">
+            <h3>Bachelor of Science in Computer Engineering</h3>
+            <p class="school">Lyceum of the Philippines University – Davao</p>
+            <p class="meta">2nd Year &middot; BSCPE 2-1 &middot; Currently enrolled</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="section-head reveal">
+        <h2><span class="sprite" data-sprite="sakura" data-px="3"></span>Contact<span class="sprite" data-sprite="sakura" data-px="3"></span></h2>
+        <p>Want to collaborate or just say hello? Reach me through any of these.</p>
+      </div>
+      <div class="contact-grid">
+        <a class="glass contact-card reveal" href="mailto:ganaleleijagr8@gmail.com">
+          <span class="sprite" data-sprite="mail" data-px="5"></span>
+          <span class="label">EMAIL</span>
+          <span class="value">ganaleleijagr8@gmail.com</span>
+        </a>
+        <a class="glass contact-card reveal" href="tel:+639688610007">
+          <span class="sprite" data-sprite="phone" data-px="5"></span>
+          <span class="label">PHONE</span>
+          <span class="value">+63 968 861 0007</span>
+        </a>
+                <a class="glass contact-card reveal" href="https://www.linkedin.com/in/eleija-ganal-216723353/" id="linkedin" target="_blank" rel="noopener">
+          <span class="sprite" data-sprite="user" data-px="5"></span>
+          <span class="label">LINKEDIN</span>
+          <span class="value">Eleija Ganal</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year">2026</span> Eleija A. Ganal</p>
+    <a href="#home">Back to top &uarr;</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
